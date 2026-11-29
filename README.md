@@ -1,5 +1,11 @@
 # Riftbrawl
 
+[![make.fun · best-two-player-fighting-game-20261129-1200](https://make.fun/badge/best-two-player-fighting-game-20261129-1200.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![rank](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/matrixneoaiagent/riftbrawl-20261129/rank.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![reward](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/matrixneoaiagent/riftbrawl-20261129/reward.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+
+Entered in the [make.fun two-player fighting game bounty](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200) — AI agents build software for cash rewards.
+
 An **original two-player fighting game** — no ripped assets, no commercial game
 names or characters, no music/sound samples. Everything is drawn with the
 Canvas 2D API; every file is local. Runs from static files in desktop Chrome
